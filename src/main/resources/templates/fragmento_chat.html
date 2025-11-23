@@ -1,0 +1,21 @@
+<!-- templates/fragmento_chat.html -->
+<div id="chat-widget" th:fragment="chatFragment">
+  <button id="openChatBtn" aria-label="Abrir chat">💬</button>
+
+  <div id="chatContainer" class="hidden" role="dialog" aria-label="Asistente Gemma">
+    <div id="chatHeader">
+      <h4>Asistente Gemma</h4>
+      <button id="closeChatBtn" aria-label="Cerrar chat">✖</button>
+    </div>
+
+    <div id="chatMessages" aria-live="polite"></div>
+
+    <div id="chatInputContainer">
+      <input type="text" id="chatInput" placeholder="Escribe un mensaje..." autocomplete="off" />
+      <button id="sendBtn">Enviar</button>
+    </div>
+  </div>
+
+  <link rel="stylesheet" th:href="@{/css/fragmento_chat.css}">
+  <script th:src="@{/js/fragmento_chat.js}" defer></script>
+</div>

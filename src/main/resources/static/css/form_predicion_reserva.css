@@ -1,0 +1,226 @@
+/* Reseteo de estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    /* Asegura que la navegación esté en la parte superior */
+    z-index: 10;
+    /* Asegura que la navegación esté por encima del carrusel */
+}
+
+.logo {
+    width: 40px;
+    /* Tamaño adecuado */
+    height: 40vpx;
+    margin-left: 250px;
+    /* Espacio entre la imagen y el texto */
+
+    border-radius: 50%;
+    /* Opcional: si quieres que la imagen sea redonda */
+
+}
+
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu-izquierda {
+
+    background-color: #333;
+    width: 100%;
+    /* Ocupará todo el ancho de la pantalla */
+    height: 60px;
+    /* Ajusta la altura según necesites */
+    position: fixed;
+    /* Fija el menú en la parte superior */
+    top: 0px;
+    /* Se pega arriba */
+    left: 0;
+    /* Se alinea al borde izquierdo */
+    position: fixed;
+
+}
+
+.menu-izquierda li {
+    margin-right: 60px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+
+}
+
+.menu-izquierda li:hover {
+
+    transform: scale(1.1);
+
+
+}
+
+.menu-derecha li {
+    margin-left: 20px;
+
+}
+
+
+
+
+a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    /* Espaciado alrededor del texto */
+    border-radius: 5px;
+    /* Bordes redondeados */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    /* Transiciones suaves */
+    font-size: 14px;
+
+}
+
+a:hover {
+    background-color: rgba(255, 215, 0, 0.7);
+    /* Fondo dorado al pasar el mouse */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 1);
+    /* Sombra luminosa */
+
+}
+
+/* Formulario Principal */
+form {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    height: 10%;
+    margin: 40px auto;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Campos de entrada */
+div {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 2px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    background-color: #f4f6f8;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+input[type="number"]:focus,
+select:focus {
+    border-color: #3498db;
+    background-color: #eaf3fb;
+    outline: none;
+}
+
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #f4f6f8;
+    background-image: url('https://image.flaticon.com/icons/svg/25/25772.svg');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 18px;
+}
+
+/* Botón */
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Estilo de texto */
+input:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    form {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    button {
+        font-size: 1rem;
+    }
+
+    input[type="number"], select {
+        font-size: 1rem;
+    }
+
+    nav h1 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Animaciones y Transiciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+form {
+    animation: fadeIn 0.6s ease-out;
+}

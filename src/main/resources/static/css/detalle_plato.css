@@ -1,0 +1,352 @@
+/* Estilo base para el cuerpo de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #87b65e;
+    color: #040404;
+}
+
+header {
+    position: relative; /* Permite que el texto se superponga */
+    min-height: 50px; /* Altura mínima del encabezado aumentada */
+    color: #fff;
+    text-align: center; /* Centrar el texto */
+    overflow: hidden; /* Oculta el desbordamiento */
+
+        background: linear-gradient(to right, rgba(51, 83, 211, 0.5), rgba(255, 165, 0, 0.5), rgba(12, 108, 79, 0.5));
+    
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    /* Asegura que la navegación esté en la parte superior */
+    z-index: 10;
+    /* Asegura que la navegación esté por encima del carrusel */
+}
+
+.logo {
+    width: 40px;
+    /* Tamaño adecuado */
+    height: 40vpx;
+    margin-left: 250px;
+    /* Espacio entre la imagen y el texto */
+
+    border-radius: 50%;
+    /* Opcional: si quieres que la imagen sea redonda */
+
+}
+
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu-izquierda {
+
+    background-color: #333;
+    width: 100%;
+    /* Ocupará todo el ancho de la pantalla */
+    height: 60px;
+    /* Ajusta la altura según necesites */
+    position: fixed;
+    /* Fija el menú en la parte superior */
+    top: 0px;
+    /* Se pega arriba */
+    left: 0;
+    /* Se alinea al borde izquierdo */
+    position: fixed;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16;
+    text-transform: uppercase;
+
+}
+
+.menu-izquierda li {
+    margin-right: 60px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+
+}
+
+.menu-izquierda li:hover {
+
+    transform: scale(1.1);
+
+
+}
+
+.menu-derecha li {
+    margin-left: 20px;
+
+}
+
+
+
+
+a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    /* Espaciado alrededor del texto */
+    border-radius: 5px;
+    /* Bordes redondeados */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    /* Transiciones suaves */
+    font-size: 14px;
+
+}
+
+a:hover {
+    background-color: rgba(255, 215, 0, 0.7);
+    /* Fondo dorado al pasar el mouse */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 1);
+    /* Sombra luminosa */
+
+}
+
+
+
+/* Detalles del plato */
+.detalle-plato {
+    margin: 50px auto;
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.menu-card h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.menu-card p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.menu-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Calificación de los platos */
+.calificacion {
+    margin: 20px 0;
+    font-size: 1.3rem;
+}
+
+.calificacion i {
+    color: #f39c12;
+}
+
+/* Botones de acción */
+.btn-realizar-pedido, .btn-carrito {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-realizar-pedido:hover, .btn-carrito:hover {
+    background-color: #218838;
+}
+
+/* Formulario del carrito */
+.form-carrito {
+    margin-top: 10px;
+}
+
+.cantidad-input {
+    width: 60px;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+/* Mensaje de éxito después de la compra */
+#mensaje {
+    display: none;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    background-color: #28a745;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Testimonios */
+#testimonios {
+    background-color: #f1f1f1;
+    padding: 50px 0;
+}
+
+#testimonios h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.testimonios-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.testimonio {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 30%;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Contacto */
+#contacto {
+    background-color: #ffffff;
+    padding: 50px 0;
+}
+
+#contacto form input, #contacto form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#contacto form button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+}
+
+/* Redes Sociales */
+#redes-sociales {
+    background-color: #f8f9fa;
+    padding: 50px 0;
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #28a745;
+}
+
+/* Footer */
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Estilos para las estrellas */
+/* Estilos para las estrellas */
+.estrellas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    direction: rtl;  /* Esto hace que las estrellas se alineen de derecha a izquierda */
+}
+
+.estrellas input[type="radio"] {
+    display: none; /* Ocultamos los inputs, ya que solo mostramos las etiquetas */
+}
+
+.estrellas label {
+    font-size: 2rem;
+    color: #ccc;  /* Color de la estrella desactivada */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* Efecto cuando el usuario pasa el mouse por encima */
+.estrellas label:hover,
+.estrellas input[type="radio"]:checked ~ label {
+    color: #ffbf00;  /* Color de la estrella cuando el usuario pasa el mouse o la selecciona */
+}
+
+/* Estilo cuando el usuario pasa el ratón por encima */
+.estrellas label:hover,
+.estrellas input[type="radio"]:checked ~ label {
+    color: #ffbf00;  /* Resalta de color amarillo */
+}
+
+/* Estilo para mostrar las estrellas según la calificación seleccionada */
+.estrellas input[type="radio"]:checked ~ label {
+    color: #ffbf00;  /* Cambiar color a amarillo cuando se hace check */
+}
+
+/* Modal de pedido */
+/* Estilo del Modal */
+.modal {
+    display: none;  /* Ocultar el modal por defecto */
+    position: fixed;
+    z-index: 1; /* Asegúrate de que esté encima de otros elementos */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);  /* Fondo oscuro */
+    padding-top: 60px;
+}
+
+/* Contenido del Modal */
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* O el tamaño que prefieras */
+    max-width: 500px;
+}
+
+/* El botón de cerrar */
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
